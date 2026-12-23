@@ -222,3 +222,5 @@ export function* search(P, self, list, seed = 1, budget = 1) {
   const b = runs[0], v = dec(b.c.best().x, b.hand); return { v, loss: b.c.best().f, detail: score(v, true), others: runs.slice(1).map(r => ({ v: dec(r.c.best().x, r.hand), loss: r.c.best().f })) };
 }
 export function run(it) { let r = it.next(); while (!r.done) r = it.next(); return r.value; }
+// From comparison pixels back to photo pixels.
+export const toPhoto = (v, P) => ({ ...v, x: P.ox + v.x * P.f, y: P.oy + v.y * P.f, size: v.size * P.f });

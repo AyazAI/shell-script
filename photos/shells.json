@@ -1,0 +1,250 @@
+[
+ {
+  "name": "ember",
+  "label": "Cyclophorus linguiferus",
+  "by": "Richard Parker",
+  "url": "https://www.flickr.com/photos/28722516@N02/3855437121",
+  "tip": [
+   0.38,
+   0.54
+  ],
+  "far": [
+   0.93,
+   0.85
+  ],
+  "v": {
+   "W": 2.01679,
+   "T": 1.00807,
+   "a": 0.518255,
+   "b": 0.823312,
+   "q": 0.376722,
+   "p": 0,
+   "tilt": 0.0904815,
+   "spin": 3.74978,
+   "roll": 1.84291,
+   "size": 162.319,
+   "x": 189.092,
+   "y": 230.087,
+   "hand": 1
+  },
+  "iou": 0.956,
+  "echo": 0.221
+ },
+ {
+  "name": "swirl",
+  "label": "Heath snail",
+  "by": "Roberto Verzo",
+  "url": "https://www.flickr.com/photos/verzo/15073405430",
+  "tip": [
+   0.495,
+   0.525
+  ],
+  "far": [
+   0.49,
+   0.2
+  ],
+  "v": {
+   "W": 1.80255,
+   "T": 0.549838,
+   "a": 0.41825,
+   "b": 0.501548,
+   "q": 0.160154,
+   "p": 0,
+   "tilt": 0.0906942,
+   "spin": 0.855758,
+   "roll": 0.573591,
+   "size": 88.9972,
+   "x": 242.27,
+   "y": 187.454,
+   "hand": 1
+  },
+  "iou": 0.95,
+  "echo": 0.251
+ },
+ {
+  "name": "ram",
+  "label": "Ammonite fossil",
+  "by": "James St. John",
+  "url": "https://www.flickr.com/photos/jsjgeology/15053940658",
+  "tip": [
+   0.45,
+   0.417
+  ],
+  "far": [
+   0.96,
+   0.66
+  ],
+  "v": {
+   "W": 2.00905,
+   "T": 0.268816,
+   "a": 0.739431,
+   "b": 0.345858,
+   "q": 0.27524,
+   "p": 0,
+   "tilt": 0.0221432,
+   "spin": -0.502544,
+   "roll": 0.104887,
+   "size": 163.226,
+   "x": 216.067,
+   "y": 183.778,
+   "hand": -1
+  },
+  "iou": 0.939,
+  "echo": 0.354
+ },
+ {
+  "name": "nautilus",
+  "label": "Nautilus",
+  "by": "Chief Trent",
+  "url": "https://www.flickr.com/photos/texese/148762849",
+  "tip": [
+   0.41,
+   0.33
+  ],
+  "far": [
+   0.65,
+   0.9
+  ],
+  "v": {
+   "W": 2.28874,
+   "T": 0.428193,
+   "a": 0.965648,
+   "b": 0.434584,
+   "q": -0.531783,
+   "p": 0,
+   "tilt": 0.384307,
+   "spin": 0.25691,
+   "roll": -0.551102,
+   "size": 134.441,
+   "x": 198.398,
+   "y": 129.669,
+   "hand": -1
+  },
+  "iou": 0.933,
+  "echo": 0.096
+ },
+ {
+  "name": "candy",
+  "label": "Pink and yellow snail",
+  "by": "Dennis Hill",
+  "url": "https://www.flickr.com/photos/fontplaydotcom/504462743",
+  "tip": [
+   0.33,
+   0.345
+  ],
+  "far": [
+   0.95,
+   0.62
+  ],
+  "v": {
+   "W": 2.572,
+   "T": 3.41081,
+   "a": 1.11922,
+   "b": 1.38318,
+   "q": 0.056782,
+   "p": 0.347311,
+   "tilt": 0.367591,
+   "spin": -0.0795099,
+   "roll": 0.233782,
+   "size": 125.845,
+   "x": 166.005,
+   "y": 121.098,
+   "hand": 1
+  },
+  "iou": 0.935,
+  "echo": 0.365
+ },
+ {
+  "name": "apple",
+  "label": "Brown snail shell",
+  "by": "Jorge Elías",
+  "url": "https://www.flickr.com/photos/italintheheart/8018299645",
+  "tip": [
+   0.22,
+   0.175
+  ],
+  "far": [
+   0.96,
+   0.83
+  ],
+  "v": {
+   "W": 2.15224,
+   "T": 2.87888,
+   "a": 1.06723,
+   "b": 1.63382,
+   "q": 0.0844218,
+   "p": 0,
+   "tilt": 0.938416,
+   "spin": -0.0885392,
+   "roll": 0.548101,
+   "size": 107.243,
+   "x": 104.872,
+   "y": 56.731,
+   "hand": 1
+  },
+  "iou": 0.935,
+  "echo": 0.236
+ },
+ {
+  "name": "leopard",
+  "label": "Babylonia spirata",
+  "by": "Anders Sandberg",
+  "url": "https://www.flickr.com/photos/arenamontanus/2766979275",
+  "tip": [
+   0.365,
+   0.06
+  ],
+  "far": [
+   0.5,
+   0.83
+  ],
+  "v": {
+   "W": 2.11993,
+   "T": 3.08593,
+   "a": 1.05619,
+   "b": 1.94855,
+   "q": 0.190938,
+   "p": 0.169899,
+   "tilt": 1.29133,
+   "spin": 3.82538,
+   "roll": 0.237202,
+   "size": 73.9223,
+   "x": 106.582,
+   "y": 28.3135,
+   "hand": 1
+  },
+  "iou": 0.925,
+  "echo": 0.351
+ },
+ {
+  "name": "turret",
+  "label": "Shell from the Philippines",
+  "by": "Roberto Verzo",
+  "url": "https://www.flickr.com/photos/verzo/4807907451",
+  "tip": [
+   0.18,
+   0.42
+  ],
+  "far": [
+   1,
+   0.9
+  ],
+  "v": {
+   "W": 1.44156,
+   "T": 5.56098,
+   "a": 0.71439,
+   "b": 1.18055,
+   "q": 0.261207,
+   "p": 0.0798503,
+   "tilt": 1.50697,
+   "spin": 0.506757,
+   "roll": 1.40731,
+   "size": 74.0077,
+   "x": 87.9074,
+   "y": 108.885,
+   "hand": 1
+  },
+  "iou": 0.925,
+  "echo": 0.24
+ }
+]

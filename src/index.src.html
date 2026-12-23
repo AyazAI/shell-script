@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shell Script: find the growth formula in a seashell photo</title>
+<meta name="description" content="Add a photo of a seashell. This page finds the growth rule behind it and grows the shell in 3D.">
+<meta property="og:title" content="Shell Script"><meta property="og:description" content="Photo of a seashell in, growth formula out."><meta property="og:image" content="https://ayazai.github.io/shell-script/card.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 17c0-2 3-2 3 1s-5 4-7 0 2-10 8-8 9 9 4 14-17 3-18-6S13 2 22 4' fill='none' stroke='%23b3363f' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<style>/*CSS*/</style></head><body>
+<header><h1>Shell Script</h1><p>A coiled shell grows by one rule, repeated. Add a photo and this page works out the rule, then grows the shell again from nothing.</p>
+<div class="acts"><button id="add" class="main">Add a shell photo</button><input id="file" type="file" accept="image/*" hidden></div></header>
+<main>
+<section class="stage">
+ <figure class="photo"><div class="box" id="box"><canvas id="ph"></canvas></div>
+  <div class="tabs" id="tabs" role="group" aria-label="What to show on the photo"><button data-m="photo" aria-pressed="true">Photo</button><button data-m="over" aria-pressed="false">Rule drawn on top</button><button data-m="zoom" aria-pressed="false">Zoom test</button></div>
+  <figcaption id="say" aria-live="polite"></figcaption>
+  <div class="tools" id="tools" hidden><button id="go" class="main">Find the rule</button><button id="padd" aria-pressed="false">Brush: this is shell</button><button id="psub" aria-pressed="false">Brush: this isn't</button><button id="redo">Drag again</button></div>
+ </figure>
+ <figure class="grown"><canvas id="gl" aria-label="The shell, regrown in 3D. Drag to turn it."></canvas>
+  <div class="tabs"><button id="grow" class="main">Grow it</button><button id="pose">Turn to match the photo</button></div>
+ </figure>
+</section>
+<section class="rule">
+ <p class="big"><span id="bigW"></span> <span class="after">bigger with every full turn</span></p>
+ <div class="math" id="math"></div>
+ <ul class="marks" id="marks"></ul>
+ <p id="note"></p>
+</section>
+<section class="more"><h2>Try one of these</h2><div class="beach" id="beach"></div></section>
+<section class="bend"><h2>Bend the rule</h2><p>Same photo colours, different numbers. Turn growth right up and height right down, and a snail opens out into something like one half of a clam.</p>
+ <div class="dials" id="dials"></div>
+ <div class="acts"><button id="back">Back to the photo's rule</button><button id="other">Try the runner-up</button><button id="link">Copy a link</button><button id="stl">Download for 3D printing</button></div></section>
+<section class="how"><h2>How it finds the rule</h2>
+ <p><b>It zooms.</b> Growing by one full turn is the same as zooming in on the tip. So if you zoom a shell photo about its tip by the right amount, the picture lands on itself. The page tries every zoom from 1.1 to 6.7 and looks for the ones that match. That gives the main number.</p>
+ <p><b>It draws.</b> For the mouth shape and the camera angle, it draws thousands of candidate shells, compares each outline and each seam with your photo, and keeps nudging the best ones.</p>
+ <p><b>There's no neural network in it,</b> and your photo never leaves this page.</p>
+ <h2>When to doubt it</h2>
+ <p>One photo can't show everything. A shell seen from above hides its height, and the back is painted by guessing from the front. Clams, cowries and broken shells don't suit it, and a snail that's still at home gets in the way. It doesn't know the name of any species.</p>
+ <p class="credits" id="credits"></p>
+</section></main>
+<script>/*JS*/</script></body></html>

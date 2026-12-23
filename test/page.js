@@ -1,0 +1,14 @@
+// Drives the real page. Needs Playwright: PLAYWRIGHT_FROM=<folder with node_modules>/x.js node test/page.js
+import { createRequire } from 'module'; import assert from 'assert'; import path from 'path'; import { fileURLToPath } from 'url';
+const { chromium } = createRequire(process.env.PLAYWRIGHT_FROM || import.meta.url)('playwright'), root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
+const b = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }), p = await b.newPage({ viewport: { width: 1200, height: 820 } }), errs = [], reqs = []; p.on('pageerror', e => errs.push(e.message)); p.on('request', r => /^https?:/.test(r.url()) && reqs.push(r.url()));
+const url = 'file://' + root + '/index.html'; await p.goto(url); await p.waitForFunction(() => shell.step === 'done');
+// every ready-made shell loads, and its 3D file is closed: each edge is used once in each direction
+const n = await p.evaluate(() => SHELLS.length);
+for (let i = 0; i < n; i++) { const r = await p.evaluate(async i => { const g = SHELLS[i]; await shell.load(g.src, g); const d = new DataView(shell.solid(shell.k)), c = d.getUint32(80, true), E = new Map(), key = o => [0, 4, 8].map(e => d.getFloat32(o + e, true).toFixed(5)).join(); let bad = 0, vol = 0; for (let t = 0; t < c; t++) { const o = 84 + t * 50 + 12, k = [key(o), key(o + 12), key(o + 24)], P = [0, 12, 24].map(q => [0, 4, 8].map(e => d.getFloat32(o + q + e, true))); vol += (P[0][0] * (P[1][1] * P[2][2] - P[1][2] * P[2][1]) - P[0][1] * (P[1][0] * P[2][2] - P[1][2] * P[2][0]) + P[0][2] * (P[1][0] * P[2][1] - P[1][1] * P[2][0])) / 6; for (let j = 0; j < 3; j++) { const a = k[j], b = k[(j + 1) % 3]; if (a !== b) { const s = a < b ? a + '|' + b : b + '|' + a; E.set(s, (E.get(s) || 0) + (a < b ? 1 : -1)); } } } for (const v of E.values()) if (v) bad++; return { name: g.name, step: shell.step, bad, vol, iou: shell.iou, seen: shell.sk.seen }; }, i); console.log(r); assert.equal(r.step, 'done'); assert.equal(r.bad, 0); assert(r.vol > 0); assert(r.seen > .08); }
+// a file that isn't a picture gets a plain message
+await p.setInputFiles('#file', { name: 'x.png', mimeType: 'image/png', buffer: Buffer.from('no') }); await p.waitForFunction(() => /didn't open/.test(document.getElementById('say').textContent));
+// broken links fall back to the first shell; good ones open without a photo
+await p.goto('about:blank'); await p.goto(url + '#1,2,<b>'); await p.waitForFunction(() => shell.step === 'done');
+await p.goto('about:blank'); await p.goto(url + '#1.8,.6,.4,.5,.1,0,1,' + 'c08060'.repeat(12)); await p.waitForFunction(() => /sent you/.test(document.getElementById('say').textContent)); assert.equal(await p.textContent('#bigW'), '1.80×');
+assert.deepEqual(errs, []); assert.deepEqual(reqs, []); console.log('ok, and nothing was sent anywhere'); await b.close();
